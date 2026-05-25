@@ -1,0 +1,29 @@
+name: came_scanner
+description: A powerful document scanner with AI enhance, crop, filters, and export to PDF/ZIP.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+
+  image_picker: ^1.2.2
+  image: ^4.3.0
+  path_provider: ^2.1.5
+  share_plus: ^7.2.2
+  pdf: ^3.12.0
+  archive: ^3.6.1
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.2
+
+flutter:
+  uses-material-design: true
